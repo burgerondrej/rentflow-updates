@@ -1,11 +1,11 @@
 {
-  "version": "v2.0.0",
-  "notes": "RentFlow v2.0.0",
-  "pub_date": "2026-12-31T10:31:16Z",
+  "version": "v2.0.1",
+  "notes": "RentFlow v2.0.1",
+  "pub_date": "2026-12-31T10:52:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkxOVzh0cVZSQzVLY2d1b0wrR2Zza2xNQ0JDSmdYKzBJd3FpeDZIb2lkVUN3N1p3alAvVnB5MnFTR1lGU2F5Ti9LWTRJNWVlQWE3Y2VvQ0k2L213bmtYa1lNQmU2Y0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzEzMDc0CWZpbGU6UmVudEZsb3dfMi4wLjBfeDY0LXNldHVwLm5zaXMuemlwCnBLWjZ2OXVvMmtpMGNXYlR2bW1ya2x4dFFQVjVoQXlrRnJyOS9tOTF3cUlDSFNIV2tEalZjK0p2MXBHdVRRSjFkNXdiRFFvM25sZ2o0UlRUVFBYdUJRPT0K",
-      "url": "https://github.com/burgerondrej/rentflow-releases/releases/download/v2.0.0/RentFlow_2.0.0_x64-setup.nsis.zip"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNkxOVzh0cVZSQ3hjS2ZoV3lueGwySkJyMjZ1SFNLVithRlV5UW5TWFkxanNUZEFKenJ1QnZjZlFxTmUvRmd0cnBsWjJTNVBsWHhuK2FlNnJjbTk2VWhuL2RQOXVCRXdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE0MzIzCWZpbGU6UmVudEZsb3dfMi4wLjFfeDY0LXNldHVwLm5zaXMuemlwCnVZeEVWbG5mUGMydDZiZENUcDRqQnQ4bFZCdmpJc2kvbk1hR2QvUnlvS0hwa3NOUzJsZUxMakdaY0NQd2JXM1pxMWF0dXV0dlFRWnBjNzRtaDdrSkNBPT0K",
+      "url": "https://github.com/burgerondrej/rentflow-releases/releases/download/v2.0.1/RentFlow_2.0.1_x64-setup.nsis.zip"
     }
   }
 }
